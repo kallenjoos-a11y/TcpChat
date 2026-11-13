@@ -1,0 +1,11 @@
+/Users/Kallen/Documents/Fall_2026/TcpChat/TcpChat.Shared/obj/Debug/net10.0/TcpChat.Shared.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Kallen/Documents/Fall_2026/TcpChat/TcpChat.Shared/obj/Debug/net10.0/TcpChat.Shared.AssemblyInfoInputs.cache
+/Users/Kallen/Documents/Fall_2026/TcpChat/TcpChat.Shared/obj/Debug/net10.0/TcpChat.Shared.AssemblyInfo.cs
+/Users/Kallen/Documents/Fall_2026/TcpChat/TcpChat.Shared/obj/Debug/net10.0/TcpChat.Shared.csproj.CoreCompileInputs.cache
+/Users/Kallen/Documents/Fall_2026/TcpChat/TcpChat.Shared/bin/Debug/net10.0/TcpChat.Shared.deps.json
+/Users/Kallen/Documents/Fall_2026/TcpChat/TcpChat.Shared/bin/Debug/net10.0/TcpChat.Shared.dll
+/Users/Kallen/Documents/Fall_2026/TcpChat/TcpChat.Shared/bin/Debug/net10.0/TcpChat.Shared.pdb
+/Users/Kallen/Documents/Fall_2026/TcpChat/TcpChat.Shared/obj/Debug/net10.0/TcpChat.Shared.dll
+/Users/Kallen/Documents/Fall_2026/TcpChat/TcpChat.Shared/obj/Debug/net10.0/refint/TcpChat.Shared.dll
+/Users/Kallen/Documents/Fall_2026/TcpChat/TcpChat.Shared/obj/Debug/net10.0/TcpChat.Shared.pdb
+/Users/Kallen/Documents/Fall_2026/TcpChat/TcpChat.Shared/obj/Debug/net10.0/ref/TcpChat.Shared.dll
